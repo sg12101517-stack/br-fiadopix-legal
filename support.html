@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suporte — Caderno Fiado &amp; Pix</title>
+  <meta name="description" content="Central de suporte, perguntas frequentes e canal de atendimento oficial do aplicativo Caderno Fiado &amp; Pix." />
+  <style>
+    :root {
+      --bg: #faf7f0;
+      --surface: #ffffff;
+      --card: #f2ece0;
+      --border: #dfd6c5;
+      --ink: #17231b;
+      --muted: #546359;
+      --green: #14532d;
+      --gold: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 247, 240, 0.94);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+    .nav-wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--green); text-decoration: none; }
+    .brand-badge {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--green), var(--gold));
+      color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 900;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    nav a:hover, nav a.active { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+    main { max-width: 840px; margin: 0 auto; padding: 32px 20px 60px; }
+    h1 { margin: 0 0 12px; font-size: clamp(1.5rem, 3.8vw, 2rem); color: var(--green); }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 20px 0 28px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    .faq-item h3 { margin: 0 0 6px; font-size: 1.02rem; color: var(--green); }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--green); font-weight: 600; }
+    footer { border-top: 1px solid var(--border); padding: 24px 20px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-badge">F$</span><span>Caderno Fiado &amp; Pix</span></a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="privacy-policy.html">Privacidade (LGPD)</a>
+        <a href="terms.html">Termos de Uso</a>
+        <a class="active" href="support.html">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Central de Suporte</h1>
+    <div class="contact-card">
+      <p><strong>Atendimento Oficial / Official Support:</strong> <a href="mailto:sg12101517@gmail.com">sg12101517@gmail.com</a></p>
+      <p>Tempo médio de resposta: até 2 dias úteis (Português &amp; English). Para agilizar, informe o modelo do iPhone/iPad e a versão do iOS.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>1. Como funciona o QR Code Pix sem internet?</h3>
+      <p>O app monta localmente o padrão oficial EMV® QRCPS-MPM (BR Code) do Banco Central com a sua Chave Pix, valor da dívida e código CRC-16. Quando o cliente lê o QR Code ou cola o código no aplicativo do banco dele, a transferência vai direto para sua conta.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>2. O aplicativo cobra alguma taxa sobre o Pix recebido?</h3>
+      <p>Não. O app não intermedia transações nem cobra comissão sobre suas vendas. Toda cobrança entra direto na sua instituição financeira.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>3. Como fazer backup ao trocar de iPhone?</h3>
+      <p>Acesse a aba <strong>Ajustes</strong> &rarr; <strong>Exportar Backup JSON</strong> e salve o arquivo no iCloud Drive ou Arquivos. No novo iPhone, use <strong>Restaurar Backup JSON</strong> e toque em <strong>Restaurar Compras</strong> para recuperar o plano Pro.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>4. How do I cancel a subscription or request a refund?</h3>
+      <p>Subscriptions can be managed or canceled anytime in iPhone <strong>Settings &rarr; Apple ID &rarr; Subscriptions</strong>. Refund requests are processed directly by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Caderno Fiado &amp; Pix · <a href="index.html">Início</a> · <a href="privacy-policy.html">Privacidade</a> · <a href="terms.html">Termos de Uso</a></p>
+  </footer>
+</body>
+</html>

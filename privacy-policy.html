@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade (LGPD) — Caderno Fiado &amp; Pix</title>
+  <meta name="description" content="Política de Privacidade oficial do aplicativo Caderno Fiado &amp; Pix em conformidade com a LGPD (Lei nº 13.709/2018) e diretrizes da Apple App Store." />
+  <style>
+    :root {
+      --bg: #faf7f0;
+      --surface: #ffffff;
+      --card: #f2ece0;
+      --border: #dfd6c5;
+      --ink: #17231b;
+      --muted: #546359;
+      --green: #14532d;
+      --gold: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 247, 240, 0.94);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+    .nav-wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--green); text-decoration: none; }
+    .brand-badge {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--green), var(--gold));
+      color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 900;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    nav a:hover, nav a.active { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+    main { max-width: 840px; margin: 0 auto; padding: 32px 20px 60px; }
+    .meta {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    h1 { margin: 0 0 12px; font-size: clamp(1.5rem, 3.8vw, 2rem); color: var(--green); }
+    h2 { margin: 28px 0 10px; font-size: 1.15rem; color: var(--green); }
+    p, li { font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    .callout {
+      background: var(--surface);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+    a { color: var(--green); font-weight: 600; }
+    footer { border-top: 1px solid var(--border); padding: 24px 20px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-badge">F$</span><span>Caderno Fiado &amp; Pix</span></a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a class="active" href="privacy-policy.html">Privacidade (LGPD)</a>
+        <a href="terms.html">Termos de Uso</a>
+        <a href="support.html">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Política de Privacidade (LGPD)</h1>
+    <div class="meta">
+      <strong>Aplicativo:</strong> Caderno Fiado &amp; Pix (iOS / iPadOS) · <strong>Bundle ID:</strong> br.fiadopix.caderno<br />
+      <strong>Última atualização:</strong> 15 de novembro de 2026 · <strong>Contato DPO / Suporte:</strong> <a href="mailto:sg12101517@gmail.com">sg12101517@gmail.com</a>
+    </div>
+
+    <div class="callout">
+      <strong>Resumo Direto (Zero Servidores):</strong> O Caderno Fiado &amp; Pix opera <strong>100% offline</strong>. Nós não coletamos, não transmitimos, não vendemos e não armazenamos em servidores externos seus dados comerciais, listas de clientes, lançamentos de fiado ou sua Chave Pix.
+    </div>
+
+    <h2>1. Dados Armazenados Exclusivamente no Seu Dispositivo</h2>
+    <p>Todas as informações inseridas no aplicativo ficam gravadas apenas no armazenamento interno criptografado pelo sistema operacional do seu iPhone ou iPad (<code>Documents</code> e <code>UserDefaults</code>):</p>
+    <ul>
+      <li>Nomes de clientes, telefones de WhatsApp para cobrança, limites de crédito e datas de vencimento inseridos manualmente por você;</li>
+      <li>Histórico de lançamentos de vendas no fiado e abatimentos/pagamentos;</li>
+      <li>Sua configuração local de recebedor Pix (Chave Pix, nome do estabelecimento e cidade) usada unicamente pelo motor offline EMV® BR Code para gerar o QR Code estático na tela e no PDF.</li>
+    </ul>
+
+    <h2>2. Ausência de Coleta, Rastreamento e Intermediário Bancário</h2>
+    <ul>
+      <li>Não utilizamos SDKs de publicidade, rastreadores de terceiros, analytics em nuvem ou login obrigatório.</li>
+      <li>Não consultamos saldo bancário, não validamos chaves Pix via internet e não processamos liquidação financeira. O pagamento via Pix ocorre diretamente entre o aplicativo bancário do seu cliente e a instituição financeira da sua Chave Pix.</li>
+    </ul>
+
+    <h2>3. Compras Dentro do App (Apple StoreKit 2)</h2>
+    <p>O desbloqueio do plano <strong>Caderno Fiado Pro</strong> (Vitalício, Anual ou Mensal) é processado integralmente pela Apple App Store via StoreKit 2. Não temos acesso a dados de cartão de crédito ou informações fiscais da sua conta Apple ID.</p>
+
+    <h2>4. Direitos do Titular conforme a LGPD (Lei nº 13.709/2018)</h2>
+    <p>Como você é o único controlador e detentor local dos registros gravados no aparelho, você pode exportar seus dados em formato JSON ou CSV a qualquer momento pela aba <strong>Ajustes</strong> ou <strong>Resumo</strong>, bem como excluí-los permanentemente apagando os registros no app ou desinstalando o aplicativo.</p>
+
+    <h2>5. Privacy Policy (English Summary)</h2>
+    <p><strong>Caderno Fiado &amp; Pix</strong> does not collect, transmit, or share personal or financial data with any external servers. All customer ledger entries, WhatsApp phone notes, and Pix merchant keys are stored strictly on-device. In-app purchases are handled exclusively by Apple StoreKit 2. For any privacy inquiry under Brazil's LGPD or Apple App Store guidelines, contact <a href="mailto:sg12101517@gmail.com">sg12101517@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Caderno Fiado &amp; Pix · <a href="index.html">Início</a> · <a href="terms.html">Termos de Uso</a> · <a href="support.html">Suporte</a></p>
+  </footer>
+</body>
+</html>
