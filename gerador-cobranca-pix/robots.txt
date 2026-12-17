@@ -19,4 +19,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://fiadopix-tools.pages.dev/sitemap.xml
+Sitemap: https://sg12101517-stack.github.io/br-fiadopix-legal/sitemap.xml
